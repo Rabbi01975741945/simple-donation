@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Noakhali",
+    "description": "Noakhali is a coastal district in southeastern Bangladesh, known for its rivers, fertile lands, and historical significance.",
+    "amount": 1500,
+    "image": "https://i.ibb.co.com/PBVPBWN/image-841296-1724304822.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Feni",
+    "description": "Feni is a small but vibrant district, famous for its cultural heritage, agriculture, and trade connections with Chattogram.",
+    "amount": 1200,
+    "image": "https://i.ibb.co.com/JFyrKqs5/hq720.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Cumilla",
+    "description": "Cumilla is an ancient city with archaeological sites like Mainamati, rich traditions, and a hub for education and business.",
+    "amount": 2000,
+    "image": "https://i.ibb.co.com/35sf6H06/hq720-1.jpg"
+  }
+]
